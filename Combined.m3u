@@ -1,52 +1,77 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (2 channels) =====
+#===== Fancode | Sportlink (5 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Sunday, 29 November 2026 at 6:24:31 am
+#DATE:- Sunday, 29 November 2026 at 3:49:33 pm
 
-#EXTINF:-1 tvg-id="4250425" tvg-name="Perth Scorchers Women Vs Brisbane Heat Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250425_53125_BH-W_PS-W_fc-web_1793352701220.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Perth Scorchers Women Vs Brisbane Heat Women
-https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250646" tvg-name="England Vs Australia @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/wevb.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | England Vs Australia
+https://in-mc-vod.fancode.com/mumbai/4250646_english_hls_8d86f1035015061_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#===== SonyLIV | Sportlink (6 channels) =====
-#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [ENG] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [ENG] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795961670~acl=/*~id=61921498038191384129817029807858~hmac=7c343033618298416b450dc4d66fb3bb9f532cf8fb27d4888874c419c18884a4
+#EXTINF:-1 tvg-id="4251059" tvg-name="Abu Dhabi Knight Riders Vs Sharjah Warriorz @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251059_53162_ADKR_SW_FC-APP.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Abu Dhabi Knight Riders Vs Sharjah Warriorz
+https://in-mc-vod.fancode.com/mumbai/4251059_english_hls_a22f13544c18835_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [HIN] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [HIN] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795961670~acl=/*~id=61921498038191384129817029807858~hmac=7c343033618298416b450dc4d66fb3bb9f532cf8fb27d4888874c419c18884a4
+#EXTINF:-1 tvg-id="4251089" tvg-name="Yalla Shabab Giants Vs Royal Oman Stallions @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251089_53163_ROS_MAT_fc-App.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Yalla Shabab Giants Vs Royal Oman Stallions
+https://in-mc-vod.fancode.com/mumbai/4251089_english_hls_294d9020d065283_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [TAM] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [TAM] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795961670~acl=/*~id=61921498038191384129817029807858~hmac=7c343033618298416b450dc4d66fb3bb9f532cf8fb27d4888874c419c18884a4
+#EXTINF:-1 tvg-id="139989" tvg-name="Race Day @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Moto-GP-Valencia_Web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Race Day
+https://in-mc-vod.fancode.com/mumbai/139989_english_hls_f5611b4dbb10682_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [TEL] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [TEL] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795961670~acl=/*~id=61921498038191384129817029807858~hmac=7c343033618298416b450dc4d66fb3bb9f532cf8fb27d4888874c419c18884a4
+#===== SonyLIV | Sportlink (9 channels) =====
+#EXTINF:-1 tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG] - ACC Men's Asia Cup Rising Stars 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [ENG] - ACC Men's Asia Cup Rising Stars 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795992064~acl=/*~id=76230168357338656774033249435586~hmac=49376e083abf9c6bc82585464c0bea8c0a87d243c161e1137c85e301463763b7
 
-#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [KAN] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [KAN] - India Tour of New Zealand 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795961670~acl=/*~id=61921498038191384129817029807858~hmac=7c343033618298416b450dc4d66fb3bb9f532cf8fb27d4888874c419c18884a4
+#EXTINF:-1 tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN] - ACC Men's Asia Cup Rising Stars 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [HIN] - ACC Men's Asia Cup Rising Stars 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795992064~acl=/*~id=76230168357338656774033249435586~hmac=49376e083abf9c6bc82585464c0bea8c0a87d243c161e1137c85e301463763b7
 
-#EXTINF:-1 tvg-name="BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG] - DP World Tour @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795961670~acl=/*~id=61921498038191384129817029807858~hmac=7c343033618298416b450dc4d66fb3bb9f532cf8fb27d4888874c419c18884a4
+#EXTINF:-1 tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM] - ACC Men's Asia Cup Rising Stars 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TAM] - ACC Men's Asia Cup Rising Stars 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795992064~acl=/*~id=76230168357338656774033249435586~hmac=49376e083abf9c6bc82585464c0bea8c0a87d243c161e1137c85e301463763b7
 
-#===== Willow | Sportlink (3 channels) =====
+#EXTINF:-1 tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL] - ACC Men's Asia Cup Rising Stars 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [TEL] - ACC Men's Asia Cup Rising Stars 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795992064~acl=/*~id=76230168357338656774033249435586~hmac=49376e083abf9c6bc82585464c0bea8c0a87d243c161e1137c85e301463763b7
+
+#EXTINF:-1 tvg-name="Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN] - ACC Men's Asia Cup Rising Stars 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030237/1795853205798839_ACC_Rising_Star_FINAL_SRI-A_vs_PAK-A_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Sri Lanka A vs Pakistan A - Final - 29 Nov 2026 [KAN] - ACC Men's Asia Cup Rising Stars 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795992064~acl=/*~id=76230168357338656774033249435586~hmac=49376e083abf9c6bc82585464c0bea8c0a87d243c161e1137c85e301463763b7
+
+#EXTINF:-1 tvg-name="FC Goa vs Kerala Blasters FC - 29 Nov 2026 [ENG] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", FC Goa vs Kerala Blasters FC - 29 Nov 2026 [ENG] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795992064~acl=/*~id=76230168357338656774033249435586~hmac=49376e083abf9c6bc82585464c0bea8c0a87d243c161e1137c85e301463763b7
+
+#EXTINF:-1 tvg-name="FC Goa vs Kerala Blasters FC - 29 Nov 2026 [HIN] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", FC Goa vs Kerala Blasters FC - 29 Nov 2026 [HIN] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795992064~acl=/*~id=76230168357338656774033249435586~hmac=49376e083abf9c6bc82585464c0bea8c0a87d243c161e1137c85e301463763b7
+
+#EXTINF:-1 tvg-name="FC Goa vs Kerala Blasters FC - 29 Nov 2026 [MAL] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029519/1795048986000601_ISL26_FC_GOA_vs_Kerala_Blasters_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", FC Goa vs Kerala Blasters FC - 29 Nov 2026 [MAL] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2911/MAL/std_lrh-800300010.m3u8?hdnea=exp=1795992064~acl=/*~id=76230168357338656774033249435586~hmac=49376e083abf9c6bc82585464c0bea8c0a87d243c161e1137c85e301463763b7
+
+#EXTINF:-1 tvg-name="Mubadala Abu Dhabi Sail GP - Day 2 - 29 Nov 2026 [ENG] - Sail GP 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030172/1795785613593736_Sail-GP_Mubadala-Abu-Dhabi_Day-2_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Mubadala Abu Dhabi Sail GP - Day 2 - 29 Nov 2026 [ENG] - Sail GP 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Sail_Mub2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795992064~acl=/*~id=76230168357338656774033249435586~hmac=49376e083abf9c6bc82585464c0bea8c0a87d243c161e1137c85e301463763b7
+
+#===== Willow | Sportlink (4 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:02 AM 29-11-2026
+#LAST_UPDATE:04:32 PM 29-11-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:2
-#UPCOMING_COUNT:18
+#LIVE_COUNT:3
+#UPCOMING_COUNT:17
 
-#EXTINF:-1 tvg-id="B0HMC669H2" tvg-name="India tour of New Zealand 2026 - 2nd Test - New Zealand vs India @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/11/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",India tour of New Zealand 2026 - 2nd Test - New Zealand vs India
+#EXTINF:-1 tvg-id="B0HQP2FZQN" tvg-name="England tour of Australia 2026 - 4th T20I - Australia vs England @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.5d15b766-dd8d-489e-a00b-c9501ff25c0b/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",England tour of Australia 2026 - 4th T20I - Australia vs England
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=28fafa9deef54ae5492c4bacec4323e3:34ccd3400fc55f457c135d10d1fa2124
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=f0bce3c51ad31363f1da724db1735f6d:eaf88e8f6db5f7de84ef388339fcbf30
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/tpzkpamepv/out/v1/8d3f27b29c74424380591354d7826e51/cenc.mpd
 
-#EXTINF:-1 tvg-id="B0HBMT8GPF" tvg-name="Womens Big Bash League 2026 - 39th Match - Brisbane Heat Women vs Perth Scorchers Women @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.af84cfba-2a7f-48e7-bd8e-d70515f26873/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",Womens Big Bash League 2026 - 39th Match - Brisbane Heat Women vs Perth Scorchers Women
+#EXTINF:-1 tvg-id="B0HS8V4C1N" tvg-name="International League T20 2026 - 11th Match - Abu Dhabi Knight Riders vs Sharjah Warriorz @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.cd55785a-f89d-4d92-997c-2838dc8488dd/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",International League T20 2026 - 11th Match - Abu Dhabi Knight Riders vs Sharjah Warriorz
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ed6cbc6d1dd568da22abe5ab4bb705b6:9719c35de9d4de1ae60044ffc8e04b92
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/dnyxellnjk/out/v1/1b2e2fbf0948472692d642af94382452/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=8a3760700764c7ec2b666fe60d9e1afa:4a8304da04c679d8e7ce96d85c92fa8f
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/xnbxqhbwxy/out/v1/645c17084c7641e5be28111ba80d63c3/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HT755ZQ1" tvg-name="ACC Mens Asia Cup Rising Stars 2026 - Final - Sri Lanka A vs Pakistan A @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.210b0c4e-4917-46c7-8a3a-d57c7aceeae1/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",ACC Mens Asia Cup Rising Stars 2026 - Final - Sri Lanka A vs Pakistan A
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906
+https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd
 
 #===== Prime Video | Sportlink (4 channels) =====
 #DATE:- 21-11-2026 13:38
