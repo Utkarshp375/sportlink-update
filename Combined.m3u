@@ -1,16 +1,52 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (1 channels) =====
+#===== Fancode | Sportlink (2 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Sunday, 29 November 2026 at 1:24:30 am
+#DATE:- Sunday, 29 November 2026 at 6:24:31 am
 
-#===== Willow | Sportlink (1 channels) =====
+#EXTINF:-1 tvg-id="4250425" tvg-name="Perth Scorchers Women Vs Brisbane Heat Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250425_53125_BH-W_PS-W_fc-web_1793352701220.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Perth Scorchers Women Vs Brisbane Heat Women
+https://in-mc-vod.fancode.com/mumbai/4250425_english_hls_4181f82a7a56381_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#===== SonyLIV | Sportlink (6 channels) =====
+#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [ENG] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [ENG] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795961670~acl=/*~id=61921498038191384129817029807858~hmac=7c343033618298416b450dc4d66fb3bb9f532cf8fb27d4888874c419c18884a4
+
+#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [HIN] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [HIN] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2811/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795961670~acl=/*~id=61921498038191384129817029807858~hmac=7c343033618298416b450dc4d66fb3bb9f532cf8fb27d4888874c419c18884a4
+
+#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [TAM] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [TAM] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2811/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795961670~acl=/*~id=61921498038191384129817029807858~hmac=7c343033618298416b450dc4d66fb3bb9f532cf8fb27d4888874c419c18884a4
+
+#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [TEL] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [TEL] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2811/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795961670~acl=/*~id=61921498038191384129817029807858~hmac=7c343033618298416b450dc4d66fb3bb9f532cf8fb27d4888874c419c18884a4
+
+#EXTINF:-1 tvg-name="2nd Test - Day 3 - 29 Nov 2026 [KAN] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029913/1795525630587512_NZ_vs_IND_2nd_Test_Day3_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 3 - 29 Nov 2026 [KAN] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2811/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795961670~acl=/*~id=61921498038191384129817029807858~hmac=7c343033618298416b450dc4d66fb3bb9f532cf8fb27d4888874c419c18884a4
+
+#EXTINF:-1 tvg-name="BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG] - DP World Tour @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029986/1795622273055554_DP_World_Tour_BMW_PGA_day4_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", BMW Australian PGA Championship - Day 4 - 29 Nov 2026 [ENG] - DP World Tour
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Golf_BMW2811/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795961670~acl=/*~id=61921498038191384129817029807858~hmac=7c343033618298416b450dc4d66fb3bb9f532cf8fb27d4888874c419c18884a4
+
+#===== Willow | Sportlink (3 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:03:02 AM 29-11-2026
+#LAST_UPDATE:08:02 AM 29-11-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:0
-#UPCOMING_COUNT:20
+#LIVE_COUNT:2
+#UPCOMING_COUNT:18
+
+#EXTINF:-1 tvg-id="B0HMC669H2" tvg-name="India tour of New Zealand 2026 - 2nd Test - New Zealand vs India @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/11/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",India tour of New Zealand 2026 - 2nd Test - New Zealand vs India
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=28fafa9deef54ae5492c4bacec4323e3:34ccd3400fc55f457c135d10d1fa2124
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/xvlzg8gwhv/out/v1/20075dc33ebb454f9faf918a67a4d7f4/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HBMT8GPF" tvg-name="Womens Big Bash League 2026 - 39th Match - Brisbane Heat Women vs Perth Scorchers Women @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.af84cfba-2a7f-48e7-bd8e-d70515f26873/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",Womens Big Bash League 2026 - 39th Match - Brisbane Heat Women vs Perth Scorchers Women
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=ed6cbc6d1dd568da22abe5ab4bb705b6:9719c35de9d4de1ae60044ffc8e04b92
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/dnyxellnjk/out/v1/1b2e2fbf0948472692d642af94382452/cenc.mpd
 
 #===== Prime Video | Sportlink (4 channels) =====
 #DATE:- 21-11-2026 13:38
