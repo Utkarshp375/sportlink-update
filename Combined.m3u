@@ -1,39 +1,39 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (4 channels) =====
+#===== Fancode | Sportlink (1 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Sunday, 29 November 2026 at 11:39:32 pm
+# Last Checked: Monday, 30 November 2026 at 4:09:29 am
 
-#EXTINF:-1 tvg-id="4251060" tvg-name="Desert Vipers Vs Gulf Giants @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251060_53162_DV_GG_FC-APP.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Desert Vipers Vs Gulf Giants
-https://in-mc-vod.fancode.com/mumbai/4251060_english_hls_019900125550056_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#===== SonyLIV | Sportlink (5 channels) =====
+#EXTINF:-1 tvg-name="2nd Test - Day 4 - 30 Nov 2026 [ENG] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 4 - 30 Nov 2026 [ENG] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796041319~acl=/*~id=45316282192852501999379554301603~hmac=bb4e93c24272bc6930257f9fe6ae40e623407312b64fbbdc15bc20c71bd779ed
 
-#EXTINF:-1 tvg-id="4251311" tvg-name="Fim Awards Ceremony @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Moto-GP-Valencia_Web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Fim Awards Ceremony
-https://in-mc-vod.fancode.com/mumbai/4251311_english_hls_7a5520d98854349_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-name="2nd Test - Day 4 - 30 Nov 2026 [HIN] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 4 - 30 Nov 2026 [HIN] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796041319~acl=/*~id=45316282192852501999379554301603~hmac=bb4e93c24272bc6930257f9fe6ae40e623407312b64fbbdc15bc20c71bd779ed
 
-#EXTINF:-1 tvg-id="4250616" tvg-name="Bos Vs Ny @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/5_web.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Bos Vs Ny
-https://in-mc-vod.fancode.com/mumbai/4250616_english_hls_4cb86bad5368821_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-name="2nd Test - Day 4 - 30 Nov 2026 [TAM] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 4 - 30 Nov 2026 [TAM] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1796041319~acl=/*~id=45316282192852501999379554301603~hmac=bb4e93c24272bc6930257f9fe6ae40e623407312b64fbbdc15bc20c71bd779ed
 
-#===== Willow | Sportlink (3 channels) =====
+#EXTINF:-1 tvg-name="2nd Test - Day 4 - 30 Nov 2026 [TEL] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 4 - 30 Nov 2026 [TEL] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1796041319~acl=/*~id=45316282192852501999379554301603~hmac=bb4e93c24272bc6930257f9fe6ae40e623407312b64fbbdc15bc20c71bd779ed
+
+#EXTINF:-1 tvg-name="2nd Test - Day 4 - 30 Nov 2026 [KAN] - India Tour of New Zealand 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029914/1795586747473251_NZ_vs_IND_2nd_Test_Day4_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", 2nd Test - Day 4 - 30 Nov 2026 [KAN] - India Tour of New Zealand 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1796041319~acl=/*~id=45316282192852501999379554301603~hmac=bb4e93c24272bc6930257f9fe6ae40e623407312b64fbbdc15bc20c71bd779ed
+
+#===== Willow | Sportlink (2 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:12:32 AM 30-11-2026
+#LAST_UPDATE:07:02 AM 30-11-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:2
-#UPCOMING_COUNT:18
+#LIVE_COUNT:1
+#UPCOMING_COUNT:19
 
-#EXTINF:-1 tvg-id="B0HT755ZQ1" tvg-name="ACC Mens Asia Cup Rising Stars 2026 - Final - Sri Lanka A vs Pakistan A @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.210b0c4e-4917-46c7-8a3a-d57c7aceeae1/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",ACC Mens Asia Cup Rising Stars 2026 - Final - Sri Lanka A vs Pakistan A
+#EXTINF:-1 tvg-id="B0HMC669H2" tvg-name="India tour of New Zealand 2026 - 2nd Test - New Zealand vs India @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.19313f89-c5fa-4a9c-9365-3678c06bba58/13/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",India tour of New Zealand 2026 - 2nd Test - New Zealand vs India
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HL61YCR4" tvg-name="International League T20 2026 - 12th Match - Desert Vipers vs Gulf Giants @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.ffa754a1-042f-45f5-8d17-3e52316c6e23/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",International League T20 2026 - 12th Match - Desert Vipers vs Gulf Giants
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=28e9ba662d3bd7186890bd87e9645d6c:d578f8b8b305687ec77544a7a7081df5
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xglb5v11g7/out/v1/4cb44758b0d9416687220af679b0f6b8/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=bc9a3702a01b3be164436b8954a2fbbb:2416a00c47bd045286c8592295865bd7
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lh8ttkfw9o/out/v1/541944e02297413c8df5241fadc939ec/cenc.mpd
 
 #===== Prime Video | Sportlink (4 channels) =====
 #DATE:- 21-11-2026 13:38
