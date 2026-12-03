@@ -1,86 +1,33 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (7 channels) =====
+#===== Fancode | Sportlink (4 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Wednesday, 2 December 2026 at 3:49:31 pm
+#DATE:- Thursday, 3 December 2026 at 6:44:32 pm
 
-#EXTINF:-1 tvg-id="4250647" tvg-name="Australia Vs England @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/wevb.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Australia Vs England
-https://in-mc-vod.fancode.com/mumbai/4250647_english_hls_c47bb840c425390_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251090" tvg-name="Ias Invincibles Vs Muscat Thunderers @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251090_53163_MFR_IAI_fc-App.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Ias Invincibles Vs Muscat Thunderers
+https://in-mc-vod.fancode.com/mumbai/4251090_english_hls_bd6c2ce29333150_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251063" tvg-name="Desert Vipers Vs Abu Dhabi Knight Riders @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251063_53162_ADKR_DV_FC-APP.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Desert Vipers Vs Abu Dhabi Knight Riders
-https://in-mc-vod.fancode.com/mumbai/4251063_english_hls_d93f0a5fe437988_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4249047" tvg-name="Kitchee Sc Vs Kuching City Fc @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249047_53057_KIT_KFC_fc-web_1789025065654.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Kitchee Sc Vs Kuching City Fc
+https://in-mc-vod.fancode.com/mumbai/4249047_english_hls_17242df7cd54066_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4250916" tvg-name="Wadi Kabir Royals Women Vs Muscat Thunders Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Wadi Kabir Royals Women Vs Muscat Thunders Women
-https://in-mc-vod.fancode.com/mumbai/4250916_english_hls_c2161015b432428_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4249048" tvg-name="Phnom Penh Crown Vs Gangwon Fc @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249048_53057_PPC_GW_fc-web_1789025066240.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Phnom Penh Crown Vs Gangwon Fc
+https://in-mc-vod.fancode.com/mumbai/4249048_english_hls_2a6370b75075381_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4248774" tvg-name="Jeonbuk Motors Vs Gamba Osaka @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4248774_53053_JNB_OSK_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Jeonbuk Motors Vs Gamba Osaka
-https://in-mc-vod.fancode.com/mumbai/4248774_english_hls_008499c5e251607_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#===== SonyLIV | Sportlink (1 channels) =====
+#EXTINF:-1 tvg-name="Nedbank Golf Challenge - Day 1 - 3 Dec 2026 [ENG] - DP World Tour @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029107096818_DP-World_27_Nedbank-Golf-Challenge_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Nedbank Golf Challenge - Day 1 - 3 Dec 2026 [ENG] - DP World Tour
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Ned0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796347646~acl=/*~id=62023859867365879333642614012870~hmac=f9864e1fba8e924e23f260853f7ea2763665750384d17a4655dd7f646817ae7d
 
-#EXTINF:-1 tvg-id="4249041" tvg-name="The Cong   Viettel Fc Vs Persib Bandung @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249041_53057_CV_PER_fc-web_1789025066147.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | The Cong   Viettel Fc Vs Persib Bandung
-https://in-mc-vod.fancode.com/mumbai/4249041_english_hls_ca5f2a2fb134213_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4249042" tvg-name="Seoul Vs Melbourne Victory @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249042_53057_SE_MLV_fc-web_1789025066863.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Seoul Vs Melbourne Victory
-https://in-mc-vod.fancode.com/mumbai/4249042_english_hls_b9aac4bf7841779_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#===== Willow | Sportlink (3 channels) =====
+#===== Willow | Sportlink (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:04:32 PM 02-12-2026
+#LAST_UPDATE:07:02 PM 03-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:2
-#UPCOMING_COUNT:18
+#LIVE_COUNT:0
+#UPCOMING_COUNT:20
 
-#EXTINF:-1 tvg-id="B0HP3ZTL65" tvg-name="England tour of Australia 2026 - 5th T20I - Australia vs England @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f4982f4f-76ce-4952-adcc-8c2205fef6d5/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",England tour of Australia 2026 - 5th T20I - Australia vs England
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7406af7fe51021717bae22c10485fbce:6685621bfad84ad9e333d06e5162b7d9
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/goovrrv9l7/out/v1/f6d1ec0d4f9a4e348b031ffeaaf76346/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HSBCC3QL" tvg-name="International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.b9269c96-c92b-4e9d-aa89-9897b3df6885/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",International League T20 2026 - 15th Match - Abu Dhabi Knight Riders vs Desert Vipers
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=6bc8a80011521a1fc49d2aa25be34b59:6d333f4a84766ce420e0cc83a5796d47
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/cxfcfrnalk/out/v1/666c91957d0d424fb24d08c7770654c5/cenc.mpd
-
-#===== Prime Video | Sportlink (4 channels) =====
-#DATE:- 21-11-2026 13:38
+#===== Prime Video | Sportlink (1 channels) =====
+#DATE:- 03-12-2026 13:19
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
-# Join us on Telegram: https://t.me/jitendraunatti_github
-
-#EXTINF:-1 tvg-name="ENG | NBA TV International: WNBL Full Court @virat10" tvg-id="amzn1.dv.gti.b4ba0efc-9084-47ad-90b4-557daef738b8" tvg-lang="ENGLISH" tvg-logo="https://m.media-amazon.com/images/I/71g5eWgEdLL.jpg" group-title="Prime Video | Sportlink",ENG | NBA TV International: WNBL Full Court
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"Da-mcst2q5P9xtPY18Hqog","k":"eLKrJNiNns2yRjFz38GUXw"},{"kty":"oct","kid":"t3DVtLtrWU2vmFhFqumqXw","k":"sMtG0tMc8ES8c9tx6YZfbw"}]}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-referrer=https://www.primevideo.com/
-#EXTVLCOPT:http-origin=https://www.primevideo.com
-#EXTHTTP:{"referer":"https://www.primevideo.com/","origin":"https://www.primevideo.com"}
-https://a100live-pv-ta-amazon.akamaized.net/bom-nitro/live/clients/dash/enc/kx7abkoz8y/out/v1/cb43624f6eb9424c9bfdd60ceea06549/cenc.mpd
-
-#EXTINF:-1 tvg-name="ENG | FanCode 2: Stay Tuned Slate @virat10" tvg-id="amzn1.dv.gti.0a5edca3-abc6-4a35-893d-2a9749426588" tvg-lang="ENGLISH" tvg-logo="https://m.media-amazon.com/images/I/A1ilv50jNEL.jpg" group-title="Prime Video | Sportlink",ENG | FanCode 2: Stay Tuned Slate
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"GZSx3339LoqNe5vz-5AChQ","k":"IqFESz2hjhORkWZbPWUoNQ"},{"kty":"oct","kid":"t3DVtLtrWU2vmFhFqumqXw","k":"sMtG0tMc8ES8c9tx6YZfbw"}]}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-referrer=https://www.primevideo.com/
-#EXTVLCOPT:http-origin=https://www.primevideo.com
-#EXTHTTP:{"referer":"https://www.primevideo.com/","origin":"https://www.primevideo.com"}
-https://a100live-pv-ta-amazon.akamaized.net/bom-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd
-
-#EXTINF:-1 tvg-name="ENG | FanCode 1: Sydney Sixers vs Perth Scorchers @virat10" tvg-id="amzn1.dv.gti.bdbce98b-62eb-44c7-b647-c1818b86ef6c" tvg-lang="ENGLISH" tvg-logo="https://m.media-amazon.com/images/S/combee-overridden-images/a/f/2/af2d50809ff4ab0809181077acd7d4e6.jpg" group-title="Prime Video | Sportlink",ENG | FanCode 1: Sydney Sixers vs Perth Scorchers
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"gt_KI46MS0MKMmnbcZZduQ","k":"oAsoyvSsYo53pVPUQMDdyg"},{"kty":"oct","kid":"t3DVtLtrWU2vmFhFqumqXw","k":"sMtG0tMc8ES8c9tx6YZfbw"}]}
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0
-#EXTVLCOPT:http-referrer=https://www.primevideo.com/
-#EXTVLCOPT:http-origin=https://www.primevideo.com
-#EXTHTTP:{"referer":"https://www.primevideo.com/","origin":"https://www.primevideo.com"}
-https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/b3b3fkmrbl/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd
 
 #===== Jio Hotstar | Sportlink (127 channels) =====
 #DATE:- 07-10-2026 23:25
