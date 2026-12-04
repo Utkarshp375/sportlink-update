@@ -1,25 +1,22 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (4 channels) =====
+#===== Fancode | Sportlink (3 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Thursday, 3 December 2026 at 6:44:32 pm
+#DATE:- Friday, 4 December 2026 at 1:44:36 pm
 
-#EXTINF:-1 tvg-id="4251090" tvg-name="Ias Invincibles Vs Muscat Thunderers @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251090_53163_MFR_IAI_fc-App.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Ias Invincibles Vs Muscat Thunderers
-https://in-mc-vod.fancode.com/mumbai/4251090_english_hls_bd6c2ce29333150_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250918" tvg-name="Wadi Kabir Royals Women Vs Sohar Smashers Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Wadi Kabir Royals Women Vs Sohar Smashers Women
+https://in-mc-vod.fancode.com/mumbai/4250918_english_hls_cc9d776a9d54220_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4249047" tvg-name="Kitchee Sc Vs Kuching City Fc @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249047_53057_KIT_KFC_fc-web_1789025065654.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Kitchee Sc Vs Kuching City Fc
-https://in-mc-vod.fancode.com/mumbai/4249047_english_hls_17242df7cd54066_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4249048" tvg-name="Phnom Penh Crown Vs Gangwon Fc @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249048_53057_PPC_GW_fc-web_1789025066240.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Phnom Penh Crown Vs Gangwon Fc
-https://in-mc-vod.fancode.com/mumbai/4249048_english_hls_2a6370b75075381_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251318" tvg-name="Thailand Vs Maldives @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_THA_MDV_fc-app.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Thailand Vs Maldives
+https://in-mc-vod.fancode.com/mumbai/4251318_english_hls_cb91e0937c56909_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #===== SonyLIV | Sportlink (1 channels) =====
-#EXTINF:-1 tvg-name="Nedbank Golf Challenge - Day 1 - 3 Dec 2026 [ENG] - DP World Tour @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030354/1796029107096818_DP-World_27_Nedbank-Golf-Challenge_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Nedbank Golf Challenge - Day 1 - 3 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/Golf_Ned0312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796347646~acl=/*~id=62023859867365879333642614012870~hmac=f9864e1fba8e924e23f260853f7ea2763665750384d17a4655dd7f646817ae7d
+#EXTINF:-1 tvg-name="Nedbank Golf Challenge - Day 2 - 4 Dec 2026 [ENG] - DP World Tour @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611719504995_DP-World_27_Nedbank-Golf-Challenge_Day2_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Nedbank Golf Challenge - Day 2 - 4 Dec 2026 [ENG] - DP World Tour
+https://sonyeventsglobal.akamaized.net/hls/live/2120306/Golf_Ned0412/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796415485~acl=/*~id=68298388002082903633156640187786~hmac=8212a5373d4d98d183f1fe32fbec9e61e2a835dcf51e288dc9a79fcfc5e46b5d
 
 #===== Willow | Sportlink (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:07:02 PM 03-12-2026
+#LAST_UPDATE:02:02 PM 04-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
 #LIVE_COUNT:0
