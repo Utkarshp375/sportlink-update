@@ -1,28 +1,55 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (5 channels) =====
+#===== Fancode | Sportlink (6 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Saturday, 5 December 2026 at 11:24:35 am
+#DATE:- Saturday, 5 December 2026 at 8:59:33 pm
 
-#EXTINF:-1 tvg-id="4251176" tvg-name="Jersey Vs United Arab Emirates @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251176_53172_UAE_JSY_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Jersey Vs United Arab Emirates
-https://in-mc-vod.fancode.com/mumbai/4251176_english_hls_6a83c9d69310054_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251067" tvg-name="Abu Dhabi Knight Riders Vs Gulf Giants @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251067_53162_ADKR_GG_FC-APP.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Abu Dhabi Knight Riders Vs Gulf Giants
+https://in-mc-vod.fancode.com/mumbai/4251067_english_hls_2970bc51d028590_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251177" tvg-name="Canada Vs Kuwait @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251177_53172_KUW_CAN_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Canada Vs Kuwait
-https://in-mc-vod.fancode.com/mumbai/4251177_english_hls_e6cd81359a15764_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250922" tvg-name="Oca Invincibles Women Vs Ghubra Giants Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/IMG_7278.jpeg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Oca Invincibles Women Vs Ghubra Giants Women
+https://in-mc-vod.fancode.com/mumbai/4250922_english_hls_88b4e0968e86198_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251319" tvg-name="Bahrain Vs Bhutan @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251319_53177_BRN_BHU_fc-app.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Bahrain Vs Bhutan
-https://in-mc-vod.fancode.com/mumbai/4251319_english_hls_75a777476c70243_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250022" tvg-name="Stoke City F.c. Vs Queens Park Rangers F.c. @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250022_52993_STK_QPR_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Stoke City F.c. Vs Queens Park Rangers F.c.
+https://in-mc-vod.fancode.com/mumbai/4250022_english_hls_a6a3148a6f97118_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251092" tvg-name="Ias Invincibles Vs Mustafa Fragrance House Strikers @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251092_53163_IAI_MFR_fc-App.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Ias Invincibles Vs Mustafa Fragrance House Strikers
-https://in-mc-vod.fancode.com/mumbai/4251092_english_hls_75bc793f759572_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4247710" tvg-name="Rayo Vallecano Vs Levante @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247710_53004_RVL_LET_FC-App.png" group-title="Fancode | Sportlink",[DRM] ENG | Rayo Vallecano Vs Levante
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"hfuB908gXsbroRcZQhiPvQ","kid":"KOnSuHFMPCqIuU9ocjUQjQ","kty":"oct"}],"type":"temporary"}
+#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
+#EXTVLCOPT:http-referrer=https://fancode.com/
+#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
+https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247710_english_757098/ad-drm-h264/master.mpd
 
-#===== Willow | Sportlink (1 channels) =====
+#EXTINF:-1 tvg-id="4251169" tvg-name="Ce Sabadell Vs Eibar @virat10" tvg-logo="https://images.fancode.com/aig/match/v1795678540543/4251169_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Ce Sabadell Vs Eibar
+https://in-mc-vod.fancode.com/mumbai/4251169_english_hls_b940c1291175817_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#===== SonyLIV | Sportlink (3 channels) =====
+#EXTINF:-1 tvg-name="Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [ENG] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [ENG] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive0512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796529448~acl=/*~id=49649618656013387970802848223899~hmac=a209665a762d9f33c6bb723bc3c1222a7de4d77fe25631756167aaf6ebe6bab1
+
+#EXTINF:-1 tvg-name="Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [HIN] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [HIN] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2018457/Footlive0512/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796529448~acl=/*~id=49649618656013387970802848223899~hmac=a209665a762d9f33c6bb723bc3c1222a7de4d77fe25631756167aaf6ebe6bab1
+
+#EXTINF:-1 tvg-name="Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [BEN] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030262/1795891811503950_ISL_Inter_Kashi_vs_Mohun_Bagan_SG_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Inter Kashi vs Mohun Bagan Super Giant - 5 Dec 2026 [BEN] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2005444/Footlive0512/BEN/std_lrh-800300010.m3u8?hdnea=exp=1796529448~acl=/*~id=49649618656013387970802848223899~hmac=a209665a762d9f33c6bb723bc3c1222a7de4d77fe25631756167aaf6ebe6bab1
+
+#===== Willow | Sportlink (2 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:12:32 PM 05-12-2026
+#LAST_UPDATE:09:32 PM 05-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:0
-#UPCOMING_COUNT:20
+#LIVE_COUNT:1
+#UPCOMING_COUNT:19
+
+#EXTINF:-1 tvg-id="B0HRL7ZT9P" tvg-name="International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.2376076b-277d-4ef9-8ac3-afd1a4634513/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",International League T20 2026 - 19th Match - Abu Dhabi Knight Riders vs Gulf Giants
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=dd92bce775a85a38a6b48f79f0f25890:4c33db536d4c230a7e8127994ce8561b
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/akbjp9zrv1/out/v1/0ce8f3f5ae754fc788f76e4426fb5ae9/cenc.mpd
 
 #===== Prime Video | Sportlink (1 channels) =====
 #DATE:- 03-12-2026 13:19
