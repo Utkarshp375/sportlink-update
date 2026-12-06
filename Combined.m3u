@@ -1,75 +1,29 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (7 channels) =====
+#===== Fancode | Sportlink (3 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Sunday, 6 December 2026 at 5:59:32 pm
+#DATE:- Monday, 7 December 2026 at 1:39:29 am
 
-#EXTINF:-1 tvg-id="4251068" tvg-name="Sharjah Warriorz Vs Mi Emirates @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251068_53162_MIE_SW_FC-APP.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Sharjah Warriorz Vs Mi Emirates
-https://in-mc-vod.fancode.com/mumbai/4251068_english_hls_d697d6477b3740_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251093" tvg-name="Muscat Thunderers Vs Yalla Shabab Giants @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251093_53163_MUT_YSG_fc-App.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Muscat Thunderers Vs Yalla Shabab Giants
-https://in-mc-vod.fancode.com/mumbai/4251093_english_hls_0d7257c7fa32817_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4250023" tvg-name="Burnley Vs Preston North End F.c. @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250023_52993_BUR_PST_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Burnley Vs Preston North End F.c.
-https://in-mc-vod.fancode.com/mumbai/4250023_english_hls_07a9f2b0cb59722_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4247717" tvg-name="Ca Osasuna Vs Elche Cf @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247717_53004_OSN_ELC_FC-App.png" group-title="Fancode | Sportlink",[DRM] ENG | Ca Osasuna Vs Elche Cf
+#EXTINF:-1 tvg-id="4247715" tvg-name="Atletico De Madrid Vs Real Betis @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247715_53004_ATM_RB_FC-App.png" group-title="Fancode | Sportlink",[DRM] ENG | Atletico De Madrid Vs Real Betis
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"MsjcB-XeVnEKfFtpL7phjQ","kid":"PwsSE5p_NmO640KZ4WFtWQ","kty":"oct"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"ds-4s3YT5R6v_T_hiroa9A","kid":"Vs6zInsYO8q2BqSAUtimig","kty":"oct"}],"type":"temporary"}
 #EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
 #EXTVLCOPT:http-referrer=https://fancode.com/
 #EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
-https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247717_english_277816/ad-drm-h264/master.mpd
+https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247715_english_705765/ad-drm-h264/master.mpd
 
-#EXTINF:-1 tvg-id="139531" tvg-name="Race @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png" group-title="Fancode | Sportlink",[DRM] ENG | Race
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"xXEG9J3uQIYoywzdLrsXjQ","kid":"UwtdA9e_Qm2R_bdEVbBeWw","kty":"oct"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
-https://in-mc-flive.fancode.com/mumbai/139531_english_dash_95725_1drmta-di_h264/index.mpd
+#EXTINF:-1 tvg-id="4251155" tvg-name="Day 4   World Feed @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Hero-World-Challenge_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Day 4   World Feed
+https://in-mc-vod.fancode.com/mumbai/4251155_english_hls_72dc693e8037702_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="139531" tvg-name="Race @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/F1-ETIHAD-AIRWAYS-ABU-DHABI-GRAND-PRIX-2026-web.png" group-title="Fancode | Sportlink",[DRM] HIN | Race
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"N8SvaX0rCdo2YJ4Ibxu4sQ","kid":"vycRbEjoRuGKogyhlTINhg","kty":"oct"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
-https://in-mc-flive.fancode.com/mumbai/139531_hindi_dash_64055_1drmta-di_h264/index.mpd
-
-#===== SonyLIV | Sportlink (4 channels) =====
-#EXTINF:-1 tvg-name="Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [ENG] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796603958~acl=/*~id=10013758526241753035111538615301~hmac=4f5c4bfb0d9931641e68b20e1478197629fec4d1f668812ef2666f071df6516c
-
-#EXTINF:-1 tvg-name="Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [HIN] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2018458/footlive0612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796603958~acl=/*~id=10013758526241753035111538615301~hmac=4f5c4bfb0d9931641e68b20e1478197629fec4d1f668812ef2666f071df6516c
-
-#EXTINF:-1 tvg-name="Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [MAL] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030263/1795892986628325_ISL_Kerala_Blasters_vs_Churchill_Brothers_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Kerala Blasters FC vs Churchill Brothers FC - 6 Dec 2026 [MAL] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2094587/footlive0612/MAL/std_lrh-800300010.m3u8?hdnea=exp=1796603958~acl=/*~id=10013758526241753035111538615301~hmac=4f5c4bfb0d9931641e68b20e1478197629fec4d1f668812ef2666f071df6516c
-
-#EXTINF:-1 tvg-name="Nedbank Golf Challenge - Day 4 - 6 Dec 2026 [ENG] - DP World Tour @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030432/179611721532195_DP-World_27_Nedbank-Golf-Challenge_Day4_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Nedbank Golf Challenge - Day 4 - 6 Dec 2026 [ENG] - DP World Tour
-https://sonyeventsglobal.akamaized.net/hls/live/2120308/Golf_Ned0612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796603958~acl=/*~id=10013758526241753035111538615301~hmac=4f5c4bfb0d9931641e68b20e1478197629fec4d1f668812ef2666f071df6516c
-
-#===== Willow | Sportlink (2 channels) =====
+#===== Willow | Sportlink (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:06:32 PM 06-12-2026
+#LAST_UPDATE:02:32 AM 07-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
-#UPCOMING_COUNT:19
-
-#EXTINF:-1 tvg-id="B0HRJH7F28" tvg-name="International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9171619a-177c-4f9f-96f4-d6427f1e9882/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",International League T20 2026 - 20th Match - Mi Emirates vs Sharjah Warriorz
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=f6b679fd30a437081cc825d1e6266c4a:796b0f8808bcb8ceb9dae5cbea607953
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/furr7le93j/out/v1/ce49569673f146f6b75150f258ecef10/cenc.mpd
+#LIVE_COUNT:0
+#UPCOMING_COUNT:20
 
 #===== Prime Video | Sportlink (1 channels) =====
 #DATE:- 03-12-2026 13:19
