@@ -1,72 +1,58 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (8 channels) =====
+#===== Fancode | Sportlink (9 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Saturday, 12 December 2026 at 9:39:34 pm
+#DATE:- Sunday, 13 December 2026 at 11:39:37 am
 
-#EXTINF:-1 tvg-id="4250656" tvg-name="South Africa Vs Bangladesh @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Cricket_FC-Web123.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | South Africa Vs Bangladesh
-https://in-mc-vod.fancode.com/mumbai/4250656_english_hls_728aca479034161_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250959" tvg-name="Australia Vs New Zealand @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-Web-psd.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Australia Vs New Zealand
+https://in-mc-vod.fancode.com/mumbai/4250959_english_hls_beed0e211696300_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251075" tvg-name="Desert Vipers Vs Abu Dhabi Knight Riders @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251075_53162_DV_ADKR_FC-APP.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Desert Vipers Vs Abu Dhabi Knight Riders
-https://in-mc-vod.fancode.com/mumbai/4251075_english_hls_caea77925577668_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251188" tvg-name="Uganda Vs Kuwait @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251188_53172_UGA_KUW_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Uganda Vs Kuwait
+https://in-mc-vod.fancode.com/mumbai/4251188_english_hls_34b7b760813441_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251099" tvg-name="Mustafa Fragrance House Strikers Vs Royal Oman Stallions @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251099_53163_MFR_ROS_fc-App.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Mustafa Fragrance House Strikers Vs Royal Oman Stallions
-https://in-mc-vod.fancode.com/mumbai/4251099_english_hls_b53bbfc3a767216_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251189" tvg-name="Italy Vs United Arab Emirates @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251189_53172_UAE_ITA_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Italy Vs United Arab Emirates
+https://in-mc-vod.fancode.com/mumbai/4251189_english_hls_46393ef5dc78778_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4247721" tvg-name="Villarreal Cf Vs Rayo Vallecano @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247721_53004_VIL_RVL_FC-App.png" group-title="Fancode | Sportlink",[DRM] ENG | Villarreal Cf Vs Rayo Vallecano
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=com.clearkey.alpha
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"k":"oMFW3ollt5B9rEMUX_8xRg","kid":"C6KVvj2DTvSNMGESajCj7w","kty":"oct"}],"type":"temporary"}
-#EXTVLCOPT:http-user-agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1
-#EXTVLCOPT:http-referrer=https://fancode.com/
-#EXTHTTP:{"user-agent":"ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1","referer":"https://fancode.com/"}
-https://in-mc-flive.fancode.com/mumbai/4247721_english_dash_39229_1drmta-di_h264/index.mpd
+#EXTINF:-1 tvg-id="4251330" tvg-name="Maldives Vs Thailand @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251318_53177_MDV_THA_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Maldives Vs Thailand
+https://in-mc-vod.fancode.com/mumbai/4251330_english_hls_23d5db61d878684_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4250992" tvg-name="Al Nassr Fc Vs Al Shabab Fc @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250992_53025_ANF_ASF_FC-App_1795077051491.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Al Nassr Fc Vs Al Shabab Fc
-https://in-mc-vod.fancode.com/mumbai/4250992_english_hls_fd6bd8aac836713_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251571" tvg-name="Chennai Kings Vs Bengaluru Thunders @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Chennai Kings Vs Bengaluru Thunders
+https://in-mc-vod.fancode.com/mumbai/4251571_english_hls_4b9e0ef7b954769_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251204" tvg-name="Charlton Athletic F.c Vs Swansea City A.f.c. @virat10" tvg-logo="https://images.fancode.com/aig/match/v1797091096300/4251204_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Charlton Athletic F.c Vs Swansea City A.f.c.
-https://in-mc-vod.fancode.com/mumbai/4251204_english_hls_90475d846c97820_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251100" tvg-name="Majees Titans Vs Yalla Shabab Giants @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251100_53163_MAT_YSG_fc-App.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Majees Titans Vs Yalla Shabab Giants
+https://in-mc-vod.fancode.com/mumbai/4251100_english_hls_ca0babcf4120379_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4250893" tvg-name="Day 2   Featured Groups @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Grant-Thornton-Invitational_2026_1080_x_810.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Day 2   Featured Groups
-https://in-mc-vod.fancode.com/mumbai/4250893_english_hls_bb2580e56116078_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251347" tvg-name="Finals @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/HSBC-BWF-Web.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Finals
+https://in-mc-vod.fancode.com/mumbai/4251347_english_hls_4b0ed6241b36070_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#===== SonyLIV | Sportlink (2 channels) =====
-#EXTINF:-1 tvg-name="Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Inter Kashi vs NorthEast United FC - 12 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Footlive1212/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797134857~acl=/*~id=69134327904361698598352369313936~hmac=cfa6eac114998b16479b1e3a3f042da0f1fed10e8741e377b8f82c1bc89086a0
+#EXTINF:-1 tvg-id="4251348" tvg-name="Ctr Jk Tyre Incrc @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/JK-Tyre_fc-web_1796994868748.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Ctr Jk Tyre Incrc
+https://in-mc-vod.fancode.com/mumbai/4251348_english_hls_744230c64c6486_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-name="Inter Kashi vs NorthEast United FC - 12 Dec 2026 [HIN] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030481/1796190064854468_ISL_Inter_Kashi_vs_NorthEast_United_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Inter Kashi vs NorthEast United FC - 12 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120307/Footlive1212/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797134857~acl=/*~id=69134327904361698598352369313936~hmac=cfa6eac114998b16479b1e3a3f042da0f1fed10e8741e377b8f82c1bc89086a0
+#===== SonyLIV | Sportlink (1 channels) =====
+#EXTINF:-1 tvg-name="Indonesia vs Thailand - 13 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030976/1796986346126592_AWCU19_13Dec_Indonesia_vs_Thailand_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Indonesia vs Thailand - 13 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
+https://sonyeventsglobal.akamaized.net/hls/live/2094589/criclive1312/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797186378~acl=/*~id=99681103137834139158317386240193~hmac=c9ca6326e2ed41029c77a059dd7bd848f5e4035d990f593af9b4d11b6d4e11d7
 
-#===== Willow | Sportlink (4 channels) =====
+#===== Willow | Sportlink (3 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:10:02 PM 12-12-2026
+#LAST_UPDATE:12:02 PM 13-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:3
-#UPCOMING_COUNT:17
+#LIVE_COUNT:2
+#UPCOMING_COUNT:18
 
-#EXTINF:-1 tvg-id="B0HN2TPV9V" tvg-name="India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.74a03738-0997-4434-9a04-be71f497f16c/10/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",India Women tour of South Africa 2026 - One-off Test - South Africa Women vs India Women
+#EXTINF:-1 tvg-id="B0HLPZMRSV" tvg-name="New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.3b137f3f-e396-47d0-80e9-de6d99869333/10/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",New Zealand tour of Australia 2026-27 - 1st Test - Australia vs New Zealand
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7532266ba8b41836e09f8d40ac434d55:5c265424ef45b9270736d6002574071d
-https://ss-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/pvstcta2yq/out/v1/748a869c9c8b43ae8130059077fd3eae/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=2c4c61b737c8be0da7b55a614ffb3ebc:beacccaf58a9f2c0c988c954edd35943
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vnzyzyjwng/out/v1/55f86c2467214d08aa278291395a8c62/cenc.mpd
 
-#EXTINF:-1 tvg-id="B0HQV2TGPS" tvg-name="International League T20 2026 - 27th Match - Abu Dhabi Knight Riders vs Desert Vipers @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.55c54b93-a714-4ccc-866a-3f0bf1382c05/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",International League T20 2026 - 27th Match - Abu Dhabi Knight Riders vs Desert Vipers
+#EXTINF:-1 tvg-id="B0HQCWCGQW" tvg-name="ACC Women's U19 Asia Cup 2026 - 5th Match - Indonesia Women U19 vs Thailand Women U19 @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.86b529f5-c435-44ec-a9cf-cd054b8b66d5/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",ACC Women's U19 Asia Cup 2026 - 5th Match - Indonesia Women U19 vs Thailand Women U19
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=02d20c0add3f8dc8abdd08377a79396b:e363556baa45d1c898613bf498cee805
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/ednjgeihx4/out/v1/0d8b57fc7359403694bb1c2d547c8e33/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HRL1YW4J" tvg-name="Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.f85f338d-ba00-4772-aadb-69ac6ed4fcbd/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",Bangladesh tour of South Africa 2026 - 2nd T20I - South Africa vs Bangladesh
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=b13fa2de09feece6c415c454d5b44f89:efebca9091f605782b453527208599b2
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/r85fdkkbkh/out/v1/7292668717dd48b3ac6b5520d0cb5600/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=91dc514239d76de65f22329317fe8107:c162eb55b9beded4b20f2e4a106dc3c6
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/v0z9ytla4v/out/v1/6c7a62457b3640e581aeb95af36d3e5e/cenc.mpd
 
 #===== Prime Video | Sportlink (1 channels) =====
 #DATE:- 03-12-2026 13:19
