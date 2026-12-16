@@ -1,45 +1,19 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (7 channels) =====
+#===== Fancode | Sportlink (2 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Tuesday, 15 December 2026 at 12:49:34 pm
+#DATE:- Wednesday, 16 December 2026 at 8:39:32 am
 
-#EXTINF:-1 tvg-id="4251662" tvg-name="Sri Lanka Women Vs Australia Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/SLvsAUSWeb.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Sri Lanka Women Vs Australia Women
-https://in-mc-vod.fancode.com/mumbai/4251662_english_hls_b34670dd6f91104_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4249536" tvg-name="Western Australia Women Vs South Australian Scorpions @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249536_53075_SAU-W_WA-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Western Australia Women Vs South Australian Scorpions
+https://in-mc-vod.fancode.com/mumbai/4249536_english_hls_f4f19f727556801_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251192" tvg-name="Uganda Vs Italy @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251192_53172_UGA_ITA_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Uganda Vs Italy
-https://in-mc-vod.fancode.com/mumbai/4251192_english_hls_650a9bb2eb27810_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251193" tvg-name="United Arab Emirates Vs Kuwait @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251193_53172_UAE_KUW_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | United Arab Emirates Vs Kuwait
-https://in-mc-vod.fancode.com/mumbai/4251193_english_hls_7ef16cde5384949_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251579" tvg-name="Bihar Yoddhas Vs Bengaluru Thunders @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Bihar Yoddhas Vs Bengaluru Thunders
-https://in-mc-vod.fancode.com/mumbai/4251579_english_hls_459a5f87f496190_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251645" tvg-name="Bhagwanpur Heroes Vs Har Ki Pauri Knight @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251645_53191_BHW_HKP_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Bhagwanpur Heroes Vs Har Ki Pauri Knight
-https://in-mc-vod.fancode.com/mumbai/4251645_english_hls_860c22d91d99692_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251666" tvg-name="Bhutan Vs Bahrain @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251666_53193_BHU_BRN_fc-app.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Bhutan Vs Bahrain
-https://in-mc-vod.fancode.com/mumbai/4251666_english_hls_fb71714aae95854_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#===== SonyLIV | Sportlink (1 channels) =====
-#EXTINF:-1 tvg-name="India vs Thailand - 15 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030995/1796994575913298_AWCU19_15Dec_India_vs_Thailand_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", India vs Thailand - 15 Dec 2026 [ENG] - DP World Women's U19 Asia Cup 2026
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/criclive1512/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797363865~acl=/*~id=43507243060380134374936012931044~hmac=b94c6eac6b691969b0c03fea5629d0d2a084a02567dbfde7d783507d4c7ea2a5
-
-#===== Willow | Sportlink (2 channels) =====
+#===== Willow | Sportlink (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:01:32 PM 15-12-2026
+#LAST_UPDATE:09:02 AM 16-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
-#UPCOMING_COUNT:19
-
-#EXTINF:-1 tvg-id="B0HTFTNB6B" tvg-name="ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19 @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.94c7c7d2-acbd-4a77-902e-f0c27e313f80/1/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",ACC Women's U19 Asia Cup 2026 - 9th Match - India Women U19 vs Thailand Women U19
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=c39a14df6405a215f4c01f4871dfd12f:28e4916664bcb3ab6f5726c24ba5f879
-https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/nkzdfjtdar/out/v1/d2b05ccba4e24be686167037a3630f02/cenc.mpd
+#LIVE_COUNT:0
+#UPCOMING_COUNT:20
 
 #===== Prime Video | Sportlink (1 channels) =====
 #DATE:- 03-12-2026 13:19
