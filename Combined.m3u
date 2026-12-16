@@ -1,59 +1,55 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (6 channels) =====
+#===== Fancode | Sportlink (14 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Wednesday, 16 December 2026 at 7:49:35 pm
+#DATE:- Thursday, 17 December 2026 at 3:44:29 am
 
-#EXTINF:-1 tvg-id="4251104" tvg-name="Majees Titans Vs Mustafa Fragrance House Strikers @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251104_53163_MAT_MFR_fc-App.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Majees Titans Vs Mustafa Fragrance House Strikers
-https://in-mc-vod.fancode.com/mumbai/4251104_english_hls_f6649b5f1421519_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4249513" tvg-name="Roma Women Vs Real Madrid Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249513_53078_ROM-W_RM-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Roma Women Vs Real Madrid Women
+https://in-mc-vod.fancode.com/mumbai/4249513_english_hls_1b79a8207f47444_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251648" tvg-name="Vedanta Royal Vs Ganga Warriors @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251648_53191_VER_GAW_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Vedanta Royal Vs Ganga Warriors
-https://in-mc-vod.fancode.com/mumbai/4251648_english_hls_fbe3f25aa143555_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4249514" tvg-name="Bayern Munich Women Vs Barcelona Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249514_53078_BAY-W_BAR-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Bayern Munich Women Vs Barcelona Women
+https://in-mc-vod.fancode.com/mumbai/4249514_english_hls_6a607f00dd60635_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251079" tvg-name="Abu Dhabi Knight Riders Vs Gulf Giants @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251065_53162_GG_ADKR_FC-WEB.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Abu Dhabi Knight Riders Vs Gulf Giants
-https://in-mc-vod.fancode.com/mumbai/4251079_english_hls_60ed2a32e212084_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4249515" tvg-name="Inter Women Vs Arsenal Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249515_53078_INT-W_ARS-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Inter Women Vs Arsenal Women
+https://in-mc-vod.fancode.com/mumbai/4249515_english_hls_1b4394ee6738012_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251586" tvg-name="Bengaluru Thunders Vs Chennai Kings @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Super-T10_web.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Bengaluru Thunders Vs Chennai Kings
-https://in-mc-vod.fancode.com/mumbai/4251586_english_hls_81a3a61a4159849_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4249516" tvg-name="Hb Køge Women Vs Benfica Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249516_53078_KOG-W_BEN-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Hb Køge Women Vs Benfica Women
+https://in-mc-vod.fancode.com/mumbai/4249516_english_hls_e25ffed69388766_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251358" tvg-name="Belgium Vs Germany @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/FIH_PRO_league_Men_2026_FC-WEB.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Belgium Vs Germany
-https://in-mc-vod.fancode.com/mumbai/4251358_english_hls_94c89f134639832_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4249517" tvg-name="Manchester City Women Vs Austria Wien Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249517_53078_MCI-W_AW-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Manchester City Women Vs Austria Wien Women
+https://in-mc-vod.fancode.com/mumbai/4249517_english_hls_b7bc12000414225_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#===== SonyLIV | Sportlink (2 channels) =====
-#EXTINF:-1 tvg-name="Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [ENG] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120301/footlive1612/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797474746~acl=/*~id=10271362130257667007449655830681~hmac=e56880b8b5821118177eca7bbff9a64e2b59ef73a179df69dbd1aaa3028cff79
+#EXTINF:-1 tvg-id="4249518" tvg-name="Oud Heverlee Leuven Women Vs Chelsea F.c. Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249518_53078_OHL-W_CHE-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Oud Heverlee Leuven Women Vs Chelsea F.c. Women
+https://in-mc-vod.fancode.com/mumbai/4249518_english_hls_13ac4292a570607_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-name="Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030524/1796239179780912_ISL26_OdishaFC_vs_SportingClubDelhi_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Odisha FC vs Sporting Club Delhi - 16 Dec 2026 [HIN] - MG Indian Super League 2026-27
-https://sonyeventsglobal.akamaized.net/hls/live/2120303/footlive1612/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797474746~acl=/*~id=10271362130257667007449655830681~hmac=e56880b8b5821118177eca7bbff9a64e2b59ef73a179df69dbd1aaa3028cff79
+#EXTINF:-1 tvg-id="4249519" tvg-name="Ol Lyonnes Vs Bk Häcken Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249519_53078_OLY-W_BKH-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Ol Lyonnes Vs Bk Häcken Women
+https://in-mc-vod.fancode.com/mumbai/4249519_english_hls_7e85b30b0025415_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#===== Willow | Sportlink (4 channels) =====
+#EXTINF:-1 tvg-id="4249520" tvg-name="Paris Saint Germain Women Vs Juventus Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249520_53078_PSG-W_JUV-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Paris Saint Germain Women Vs Juventus Women
+https://in-mc-vod.fancode.com/mumbai/4249520_english_hls_c50c1a764932351_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4249521" tvg-name="Servette Women Vs Paris Fc Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249521_53078_SVT-W_PFC-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Servette Women Vs Paris Fc Women
+https://in-mc-vod.fancode.com/mumbai/4249521_english_hls_c73a05934068091_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251500" tvg-name="Mirandés Vs Deportivo De La Coruna @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251500_53185_MIR_COR_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Mirandés Vs Deportivo De La Coruna
+https://in-mc-vod.fancode.com/mumbai/4251500_english_hls_ba57a5b51e84659_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251501" tvg-name="Arosa Sc Vs Atletico De Madrid @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251501_53185_ASC_ATM_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Arosa Sc Vs Atletico De Madrid
+https://in-mc-vod.fancode.com/mumbai/4251501_english_hls_db3544ac9493157_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251502" tvg-name="Rayo Majadahonda Vs Ca Osasuna @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251502_53185_RAM_OSN_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Rayo Majadahonda Vs Ca Osasuna
+https://in-mc-vod.fancode.com/mumbai/4251502_english_hls_f9aabc8e8890808_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251503" tvg-name="Ue Sant Andreu Vs Valencia Cf @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251503_53185_UES_VAL_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Ue Sant Andreu Vs Valencia Cf
+https://in-mc-vod.fancode.com/mumbai/4251503_english_hls_6a7d00d0a677345_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#===== Willow | Sportlink (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:08:32 PM 16-12-2026
+#LAST_UPDATE:04:02 AM 17-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:3
-#UPCOMING_COUNT:17
-
-#EXTINF:-1 tvg-id="B0HTC3SWTT" tvg-name="South Africa Women vs. India Women @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.9a508e9c-3989-4852-9400-b56bd1a9413c/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",South Africa Women vs. India Women
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=8aa1a32d572bc6b01d6c63ec5e6be0e5:b65ce3f2a8e1d0c0b888a3f0f1ea6329
-https://ss-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/fxasfgzp1r/out/v1/1745c8759f9e4baca74e9b93b687520c/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HV1LXJBL" tvg-name="India vs. Sri Lanka @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.45e19891-5eee-4ed9-ad07-12d6f5021ffc/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",India vs. Sri Lanka
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=9e8636fa3d960970cb645561ad0619ce:8f547fc07e4ecf4a20531ba44bb25d11
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/uu8psuukri/out/v1/3f49afb735084e47adc933283daa82d3/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HTC92MLR" tvg-name="International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.fff0dee7-25aa-4260-98c1-751d57ec69e9/2/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",International League T20 2026 - Qualifier 1 - Gulf Giants vs Abu Dhabi Knight Riders
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=dabc4c73b628490df2e4f8381a33b5f5:5c66b53f72f04e53cc2554715d346187
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/bfd7uidi1i/out/v1/6271bd04e9b349a794a3924600c696eb/cenc.mpd
+#LIVE_COUNT:0
+#UPCOMING_COUNT:20
 
 #===== Prime Video | Sportlink (1 channels) =====
 #DATE:- 03-12-2026 13:19
