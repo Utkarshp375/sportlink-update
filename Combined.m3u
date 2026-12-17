@@ -1,55 +1,26 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (14 channels) =====
+#===== Fancode | Sportlink (2 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Thursday, 17 December 2026 at 3:44:29 am
+#DATE:- Thursday, 17 December 2026 at 5:49:31 am
 
-#EXTINF:-1 tvg-id="4249513" tvg-name="Roma Women Vs Real Madrid Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249513_53078_ROM-W_RM-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Roma Women Vs Real Madrid Women
-https://in-mc-vod.fancode.com/mumbai/4249513_english_hls_1b79a8207f47444_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4250960" tvg-name="New Zealand Vs Australia @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/Australia-vs-New-Zealand-Test-Series-webl_1797415968505.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | New Zealand Vs Australia
+https://in-mc-vod.fancode.com/mumbai/4250960_english_hls_f92c6d849d11895_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4249514" tvg-name="Bayern Munich Women Vs Barcelona Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249514_53078_BAY-W_BAR-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Bayern Munich Women Vs Barcelona Women
-https://in-mc-vod.fancode.com/mumbai/4249514_english_hls_6a607f00dd60635_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4249515" tvg-name="Inter Women Vs Arsenal Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249515_53078_INT-W_ARS-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Inter Women Vs Arsenal Women
-https://in-mc-vod.fancode.com/mumbai/4249515_english_hls_1b4394ee6738012_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4249516" tvg-name="Hb Køge Women Vs Benfica Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249516_53078_KOG-W_BEN-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Hb Køge Women Vs Benfica Women
-https://in-mc-vod.fancode.com/mumbai/4249516_english_hls_e25ffed69388766_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4249517" tvg-name="Manchester City Women Vs Austria Wien Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249517_53078_MCI-W_AW-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Manchester City Women Vs Austria Wien Women
-https://in-mc-vod.fancode.com/mumbai/4249517_english_hls_b7bc12000414225_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4249518" tvg-name="Oud Heverlee Leuven Women Vs Chelsea F.c. Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249518_53078_OHL-W_CHE-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Oud Heverlee Leuven Women Vs Chelsea F.c. Women
-https://in-mc-vod.fancode.com/mumbai/4249518_english_hls_13ac4292a570607_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4249519" tvg-name="Ol Lyonnes Vs Bk Häcken Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249519_53078_OLY-W_BKH-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Ol Lyonnes Vs Bk Häcken Women
-https://in-mc-vod.fancode.com/mumbai/4249519_english_hls_7e85b30b0025415_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4249520" tvg-name="Paris Saint Germain Women Vs Juventus Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249520_53078_PSG-W_JUV-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Paris Saint Germain Women Vs Juventus Women
-https://in-mc-vod.fancode.com/mumbai/4249520_english_hls_c50c1a764932351_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4249521" tvg-name="Servette Women Vs Paris Fc Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249521_53078_SVT-W_PFC-W_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Servette Women Vs Paris Fc Women
-https://in-mc-vod.fancode.com/mumbai/4249521_english_hls_c73a05934068091_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251500" tvg-name="Mirandés Vs Deportivo De La Coruna @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251500_53185_MIR_COR_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Mirandés Vs Deportivo De La Coruna
-https://in-mc-vod.fancode.com/mumbai/4251500_english_hls_ba57a5b51e84659_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251501" tvg-name="Arosa Sc Vs Atletico De Madrid @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251501_53185_ASC_ATM_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Arosa Sc Vs Atletico De Madrid
-https://in-mc-vod.fancode.com/mumbai/4251501_english_hls_db3544ac9493157_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251502" tvg-name="Rayo Majadahonda Vs Ca Osasuna @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251502_53185_RAM_OSN_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Rayo Majadahonda Vs Ca Osasuna
-https://in-mc-vod.fancode.com/mumbai/4251502_english_hls_f9aabc8e8890808_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4251503" tvg-name="Ue Sant Andreu Vs Valencia Cf @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251503_53185_UES_VAL_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Ue Sant Andreu Vs Valencia Cf
-https://in-mc-vod.fancode.com/mumbai/4251503_english_hls_6a7d00d0a677345_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#===== Willow | Sportlink (1 channels) =====
+#===== Willow | Sportlink (2 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:04:02 AM 17-12-2026
+#LAST_UPDATE:08:32 AM 17-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:0
-#UPCOMING_COUNT:20
+#LIVE_COUNT:1
+#UPCOMING_COUNT:19
+
+#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/4/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=25b957428b76a2ad2bc5f9c88a41c4d0:96b58bd4cb84a6fa4b750a5837012c8e
+https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/yasl4j3yza/out/v1/2a2206caab404447b545828f3c4169bd/cenc.mpd
 
 #===== Prime Video | Sportlink (1 channels) =====
 #DATE:- 03-12-2026 13:19
