@@ -1,23 +1,61 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (1 channels) =====
+#===== Fancode | Sportlink (9 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-# Last Checked: Sunday, 20 December 2026 at 4:09:31 am
+#DATE:- Sunday, 20 December 2026 at 6:24:35 pm
 
-#===== Willow | Sportlink (2 channels) =====
+#EXTINF:-1 tvg-id="4251128" tvg-name="England Vs South Africa @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/South-Africa-vs-England-Test-Series-web.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | England Vs South Africa
+https://in-mc-vod.fancode.com/mumbai/4251128_english_hls_8c2b8e42e652929_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251113" tvg-name="Royal Oman Stallions Vs Majees Titans @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251113_53163_YSG_ROS_fc-App.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Royal Oman Stallions Vs Majees Titans
+https://in-mc-vod.fancode.com/mumbai/4251113_english_hls_8d3ab7325151841_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251656" tvg-name="Jwala Kings Vs Har Ki Pauri Knight @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251656_53191_JWK_HKP_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Jwala Kings Vs Har Ki Pauri Knight
+https://in-mc-vod.fancode.com/mumbai/4251656_english_hls_1d5d62472114700_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4247731" tvg-name="Rayo Vallecano Vs Malaga @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247731_53004_RVL_MAG_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Rayo Vallecano Vs Malaga
+https://in-mc-vod.fancode.com/mumbai/4247731_english_hls_5300231cee68704_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4250785" tvg-name="Manchester City Women Vs Everton Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250785_53038_MCI-W_EVE-W_fc-app.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Manchester City Women Vs Everton Women
+https://in-mc-vod.fancode.com/mumbai/4250785_english_hls_8c950f28aa22385_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4250786" tvg-name="Charlton Athletic F.c Women Vs Arsenal Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250786_53038_CHL-W_ARS-W_fc-app.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Charlton Athletic F.c Women Vs Arsenal Women
+https://in-mc-vod.fancode.com/mumbai/4250786_english_hls_383bb03c1682187_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251621" tvg-name="Albacete Vs Rcd Mallorca @virat10" tvg-logo="https://images.fancode.com/aig/match/v1797164445600/4251621_CASACARDS_SPORTY_APP.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Albacete Vs Rcd Mallorca
+https://in-mc-vod.fancode.com/mumbai/4251621_english_hls_9193b9e37613039_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4251434" tvg-name="Germany Women Vs Belgium Women @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251434_53183_GER-W_BEL-W_FC-App.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Germany Women Vs Belgium Women
+https://in-mc-vod.fancode.com/mumbai/4251434_english_hls_854c36717a65711_2ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#===== SonyLIV | Sportlink (2 channels) =====
+#EXTINF:-1 tvg-name="Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [ENG] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797814620~acl=/*~id=58976712038359023212159011956807~hmac=90ecd27ba41486ad9fc2fab7d35295a255357b564b50aa7da6fa07c8ca6ce0bb
+
+#EXTINF:-1 tvg-name="Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [HIN] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796310189683168_ISL26_SportingClubDelhi_vs_ChurchillBrothersFC_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Sporting Club Delhi vs Churchill Brothers FC - 20 Dec 2026 [HIN] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120301/Footlive2012/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797814620~acl=/*~id=58976712038359023212159011956807~hmac=90ecd27ba41486ad9fc2fab7d35295a255357b564b50aa7da6fa07c8ca6ce0bb
+
+#===== Willow | Sportlink (3 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:12:32 PM 20-12-2026
+#LAST_UPDATE:06:32 PM 20-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
-#UPCOMING_COUNT:19
+#LIVE_COUNT:2
+#UPCOMING_COUNT:18
 
-#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/9/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand
+#EXTINF:-1 tvg-id="B0HS5K661R" tvg-name="England tour of South Africa 2026-27 - 1st Test - South Africa vs England @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.79f9aa04-14c6-4700-96e2-bd5383694f54/9/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",England tour of South Africa 2026-27 - 1st Test - South Africa vs England
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=ae1b2c3172ac7dd1fe99b3381bcdf896:f968eb2cfc31f2479903e466ad2748f8
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/shiswkbmz9/out/v1/3264ef4fe89d4869bcc1c4dc1e13c4ef/cenc.mpd
+#KODIPROP:inputstream.adaptive.license_key=7374732aa0dee3cd66789d0ffa442b4c:88191fb5e58cebbfde1e64c1de7a39a7
+https://dash-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/is2xrpisgr/out/v1/fb453c7d9e25465791a84d125dcb5d65/cenc.mpd
+
+#EXTINF:-1 tvg-id="B0HQD1VD8J" tvg-name="ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19 @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.6debd02b-62a0-4485-b244-b6357c46b3f1/3/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",ACC Women's U19 Asia Cup 2026 - Final - Sri Lanka Women U19 vs India Women U19
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.license_type=clearkey
+#KODIPROP:inputstream.adaptive.license_key=9cbb7ea5a9fb6839a7a8fe09acf897b0:6c2499c1905b1537d5ef1135f854072d
+https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/51fa04gmll/out/v1/c55aeb9b339a4280993fbfba4d6a1f3d/cenc.mpd
 
 #===== Prime Video | Sportlink (1 channels) =====
 #DATE:- 03-12-2026 13:19
