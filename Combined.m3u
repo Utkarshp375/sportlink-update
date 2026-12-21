@@ -1,29 +1,26 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (3 channels) =====
+#===== Fancode | Sportlink (2 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Monday, 21 December 2026 at 11:09:34 am
+#DATE:- Monday, 21 December 2026 at 5:39:31 pm
 
-#EXTINF:-1 tvg-id="4251200" tvg-name="Canada Vs Uganda @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251200_53172_CAN_UGA_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Canada Vs Uganda
-https://in-mc-vod.fancode.com/mumbai/4251200_english_hls_fc7962e09763969_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251658" tvg-name="Ganga Warriors Vs Bhagwanpur Heroes @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251658_53191_GAW_BHW_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Ganga Warriors Vs Bhagwanpur Heroes
+https://in-mc-vod.fancode.com/mumbai/4251658_english_hls_50a1940f5016129_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251201" tvg-name="Nepal Vs Kuwait @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251201_53172_NEP_KUW_FC-App.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Nepal Vs Kuwait
-https://in-mc-vod.fancode.com/mumbai/4251201_english_hls_1578ab36d687449_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#===== SonyLIV | Sportlink (2 channels) =====
+#EXTINF:-1 tvg-name="Mumbai City FC vs Inter Kashi - 21 Dec 2026 [ENG] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Mumbai City FC vs Inter Kashi - 21 Dec 2026 [ENG] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120302/footlive2112/ENG/std_lrh-800300010.m3u8?hdnea=exp=1797904853~acl=/*~id=83918786077872051832539746727636~hmac=67095799583a4e0b984de8ce8471763dd67d34a3d01fe87119f01a9920b21d40
 
-#===== Willow | Sportlink (2 channels) =====
+#EXTINF:-1 tvg-name="Mumbai City FC vs Inter Kashi - 21 Dec 2026 [HIN] - MG Indian Super League 2026-27 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000030580/1796311296672168_ISL26_MumbaiCityFC_vs_kashi_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Mumbai City FC vs Inter Kashi - 21 Dec 2026 [HIN] - MG Indian Super League 2026-27
+https://sonyeventsglobal.akamaized.net/hls/live/2120308/footlive2112/HIN/std_lrh-800300010.m3u8?hdnea=exp=1797904853~acl=/*~id=83918786077872051832539746727636~hmac=67095799583a4e0b984de8ce8471763dd67d34a3d01fe87119f01a9920b21d40
+
+#===== Willow | Sportlink (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
-#LAST_UPDATE:11:32 AM 21-12-2026
+#LAST_UPDATE:08:02 PM 21-12-2026
 #TELEGRAM:https://t.me/livesportsplay
 #OWNER:Md Sohanur Rahman Hady
-#LIVE_COUNT:1
-#UPCOMING_COUNT:19
-
-#EXTINF:-1 tvg-id="B0HPMK3QCS" tvg-name="New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand @virat10" tvg-logo="https://m.media-amazon.com/images/S/le-target-images-prod/amzn1.dv.gti.12b18962-e63d-462f-a25f-3a6e7a6c2c79/11/BOXART-16X9/en-US._UR1920,1080_.jpeg" group-title="Willow | Sportlink",New Zealand tour of Australia 2026-27 - 2nd Test - Australia vs New Zealand
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=804d9f965f24d87f0e6d37312ef7a9dc:4985f8259eceda7a4fd9c29670990b71
-https://a96aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/aobrv1pefk/out/v1/cdd72704b2d24176a1a6067502444880/cenc.mpd
+#LIVE_COUNT:0
+#UPCOMING_COUNT:20
 
 #===== Prime Video | Sportlink (1 channels) =====
 #DATE:- 03-12-2026 13:19
