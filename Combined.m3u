@@ -1,21 +1,14 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (4 channels) =====
+#===== Fancode | Sportlink (3 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-#DATE:- Friday, 1 January 2027 at 2:24:30 pm
+#DATE:- Friday, 1 January 2027 at 10:59:43 pm
 
-#EXTINF:-1 tvg-id="4251286" tvg-name="Hobart Hurricanes Vs Brisbane Heat @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251286_53175_HEA_HUR_fc-app_1797426127823.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Hobart Hurricanes Vs Brisbane Heat
-https://in-mc-vod.fancode.com/mumbai/4251286_english_hls_d4bca2c25175540_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+#EXTINF:-1 tvg-id="4251009" tvg-name="Al Nassr Fc Vs Al Hilal Sfc @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251009_53025_ANF_AHS_FC-App_1795077050693.png" tvg-language="English" group-title="Fancode | Sportlink",ENG | Al Nassr Fc Vs Al Hilal Sfc
+https://in-mc-vod.fancode.com/mumbai/4251009_english_hls_53d7f1a03421179_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
-#EXTINF:-1 tvg-id="4251698" tvg-name="Citizens Bank Vs Walton @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251698_53196_CIB_WAL_fc-App.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Citizens Bank Vs Walton
-https://in-mc-vod.fancode.com/mumbai/4251698_english_hls_23cdd4f5e571809_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="4249888" tvg-name="Western Sydney Wanderers Vs Macarthur @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249888_53101_SYW_MAC_fc-Web_1792223292310.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Western Sydney Wanderers Vs Macarthur
-https://in-mc-vod.fancode.com/mumbai/4249888_english_hls_385ce4217062855_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#===== SonyLIV | Sportlink (1 channels) =====
-#EXTINF:-1 tvg-name="Day 1 - 1 Jan 2027 [ENG] - United Cup 2027 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031652/1798708025713107_United_Cup_2027_day1_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Day 1 - 1 Jan 2027 [ENG] - United Cup 2027
-https://sonyeventsglobal.akamaized.net/hls/live/2120299/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798838008~acl=/*~id=93571931651250548312236369110287~hmac=16c5b69ae6c17cc1fdcad668363f2478946003de3054bc33aa60095a706392ca
+#EXTINF:-1 tvg-id="4250037" tvg-name="Burnley Vs Sheffield United F.c. @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4250037_52993_BUR_SHF_fc-web.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Burnley Vs Sheffield United F.c.
+https://in-mc-vod.fancode.com/mumbai/4250037_english_hls_25870b387313744_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #===== Willow | Sportlink (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
