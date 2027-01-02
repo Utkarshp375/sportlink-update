@@ -1,12 +1,18 @@
 #EXTM3U x-tvg-url="https://www.tsepg.cf/epg.xml.gz"
-#===== Fancode | Sportlink (1 channels) =====
+#===== Fancode | Sportlink (3 channels) =====
 # Written and Directed by ✨ D O C T O R - S T R A N G E ✨
 # Join us on Telegram: https://t.me/jitendraunatti_github
-# Last Checked: Saturday, 2 January 2027 at 1:14:29 am
+#DATE:- Saturday, 2 January 2027 at 2:00:11 pm
+
+#EXTINF:-1 tvg-id="4251287" tvg-name="Sydney Thunder Vs Perth Scorchers @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251287_53175_THU_SCO_fc-app_1797426127932.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Sydney Thunder Vs Perth Scorchers
+https://in-mc-vod.fancode.com/mumbai/4251287_english_hls_73b96ea4bf30953_7ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
+
+#EXTINF:-1 tvg-id="4249890" tvg-name="Sydney Fc Vs Brisbane Roar @virat10" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4249890_53101_SYD_BRB_fc-Web_1792223292716.jpg" tvg-language="English" group-title="Fancode | Sportlink",ENG | Sydney Fc Vs Brisbane Roar
+https://in-mc-vod.fancode.com/mumbai/4249890_english_hls_dc3b6379366787_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
 
 #===== SonyLIV | Sportlink (1 channels) =====
 #EXTINF:-1 tvg-name="Day 2 - 2 Jan 2027 [ENG] - United Cup 2027 @virat10" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000031654/1798708831331811_United_Cup_2027_day2_live_landscape_thumb.jpg" group-title="SonyLIV | Sportlink", Day 2 - 2 Jan 2027 [ENG] - United Cup 2027
-https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798903398~acl=/*~id=24982829471493964753848921049032~hmac=27da5c807bb97fb43c134cbcbe6118b4b3ddbb3c5b40a01a288c91eefea935c0
+https://sonyeventsglobal.akamaized.net/hls/live/2120300/Tennis_U0101/ENG/std_lrh-800300010.m3u8?hdnea=exp=1798930087~acl=/*~id=66326599882461798210443297748788~hmac=9ec0c7757cc3acb10d9878b919a29a77d1d28cf4d3da998b7d854cac3c8fc36a
 
 #===== Willow | Sportlink (1 channels) =====
 #PLAYLIST:Willow Cricket Event Info
